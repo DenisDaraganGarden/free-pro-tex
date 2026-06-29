@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec.bak
+
+# Distributable zip
+*.zip
+
+# Test outputs / scratch
+_verify_out/
+dist_out_demo/
+tests/_out_*/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
